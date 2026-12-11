@@ -37,7 +37,7 @@ export default function Footer() {
             <p>Inch West, Annascaul,<br />Co. Kerry, V92P9E8</p>
             <p>Host: Michelle</p>
             <a href="tel:+353857134017" style={{ color: 'rgba(255,255,255,0.7)' }}>(+353) 85 713 4017</a>
-            <a href="mailto:info@inchbeachhouse.ie" style={{ color: 'rgba(255,255,255,0.7)' }}>info@inchbeachhouse.ie</a>
+            <a href="mailto:info@inchbeachhouse.com" style={{ color: 'rgba(255,255,255,0.7)' }}>info@inchbeachhouse.com</a>
           </div>
         </div>
 

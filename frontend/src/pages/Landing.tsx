@@ -216,7 +216,7 @@ export default function Landing() {
             {[
               { label: 'Address', lines: ['Inch West, Annascaul', 'Co. Kerry, V92P9E8'] },
               { label: 'Phone', lines: ['Michelle', '(+353) 85 713 4017'] },
-              { label: 'Email', lines: ['info@inchbeachhouse.ie'] },
+              { label: 'Email', lines: ['info@inchbeachhouse.com'] },
             ].map((c, i) => (
               <div key={i} style={{
                 background: 'white', padding: '2rem', borderRadius: '12px',

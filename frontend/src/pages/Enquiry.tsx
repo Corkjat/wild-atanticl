@@ -29,7 +29,7 @@ export default function Enquiry() {
     const body = encodeURIComponent(
       `Name: ${form.name}\nEmail: ${form.email}\nCheck-in: ${form.checkIn}\nCheck-out: ${form.checkOut}\nGuests: ${form.guests}\n\nMessage:\n${form.message}`
     )
-    window.location.href = `mailto:info@inchbeachhouse.ie?subject=${sub}&body=${body}`
+    window.location.href = `mailto:info@inchbeachhouse.com?subject=${sub}&body=${body}`
     setSent(true)
   }
 
@@ -132,7 +132,7 @@ export default function Enquiry() {
                   {[
                     { label: 'Host', value: 'Michelle' },
                     { label: 'Phone', value: '(+353) 85 713 4017', href: 'tel:+353857134017' },
-                    { label: 'Email', value: 'info@inchbeachhouse.ie', href: 'mailto:info@inchbeachhouse.ie' },
+                    { label: 'Email', value: 'info@inchbeachhouse.com', href: 'mailto:info@inchbeachhouse.com' },
                     { label: 'Address', value: 'Inch West, Annascaul, Co. Kerry, V92P9E8' },
                   ].map((item, i) => (
                     <div key={i}>
